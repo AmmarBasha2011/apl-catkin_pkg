@@ -1,0 +1,20 @@
+{
+  "name": "catkin_pkg",
+  "package": "catkin-pkg",
+  "version": "1.0.0",
+  "title": "مكتبة catkin_pkg — مكتبة catkin_pkg للغة APL للغة APL",
+  "description": "مكتبة catkin_pkg للغة APL. كلمات عربية للغة APL تلف حزمة catkin_pkg.",
+  "entry": "catkin_pkg_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "catkin-pkg"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "catkin_pkg"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-catkin_pkg"
+}
